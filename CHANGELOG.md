@@ -4,6 +4,9 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y e
 
 ## [Sin publicar]
 
+### Documentación
+- README: invitación a colaborar, con enlaces a los issues para una primera contribución y a los que piden ayuda.
+
 ### Agregado
 - **Video de demostración** (`docs/demo.mp4`): grabación real de Pytrol con una sesión de ejemplo, de 20 segundos.
 - **Snap publicado en la Snap Store** (canal `beta`, 0.6.4-beta); la versión classic está subida y a la espera de la aprobación del confinamiento. Ficha, banner e icono en `packaging/store/`.
