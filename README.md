@@ -11,6 +11,8 @@
 Terminal avanzado para Linux escrito en Python con GTK 3 y VTE (el mismo motor
 que GNOME Terminal). Licencia MIT. 🇬🇧 [English version](README.en.md).
 
+> **Se buscan colaboradores.** Puedes ayudar probándolo en otras distribuciones, corrigiendo errores o mejorando la documentación. Si quieres empezar, mira los [issues para una primera contribución](https://github.com/saraivaruas/pytrol/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) o los que [piden ayuda](https://github.com/saraivaruas/pytrol/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22); si tienes una idea o encontraste un error, [abre un issue](https://github.com/saraivaruas/pytrol/issues/new/choose). Los cambios entran por *pull request* (guía en [CONTRIBUTING.md](CONTRIBUTING.md)).
+
 ![Pytrol con cuatro paneles, cada uno con su proyecto, su árbol de archivos y su editor](docs/pytrol-paneles.png)
 
 - **Sesión a tu medida**: por defecto Pytrol recuerda paneles, proyectos, archivos y contenido. Un panel puede marcarse como «no recordar» (clic derecho o menú Paneles) para que vuelva limpio, y Archivo → «Salir sin guardar la sesión» empieza de cero la próxima vez.
